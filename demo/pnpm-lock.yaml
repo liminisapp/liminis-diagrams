@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@liminis/diagrams':
-        specifier: ^0.2.2
-        version: 0.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.2.3
+        version: 0.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -36,11 +36,11 @@ importers:
 
 packages:
 
-  '@dagrejs/dagre@3.1.3':
-    resolution: {integrity: sha512-X4aUTwOReZvthaZWOVHqlJ52/ZdhZFEM4+Lh/uR4XooUSLE6p71bcy7MPGzYnNUcNh+nj+i/qJQpCMIdQnSmrg==}
+  '@dagrejs/dagre@3.1.4':
+    resolution: {integrity: sha512-tW3fsvXxSteGpBHgT/hqPxBxTibPw409mH97S6LzXe+ddak2/RtPtYkYPo5gfvzBtnjxrZnoh8ft62zA3LDAZQ==}
 
-  '@dagrejs/graphlib@4.0.6':
-    resolution: {integrity: sha512-Hjv7hbfmSBMP4nVXMFt4gusqWWHghQF0qNT4V5KHo4Jatvd+2L5VHKFnnIjXVuDnaHIRz7ZuHSnlf0RuZkOwWA==}
+  '@dagrejs/graphlib@4.0.8':
+    resolution: {integrity: sha512-B3G85dH8UebW+r2leKKmYp+YwzJnjCqT1eqDq04BtAbRa5ULgCQuVfsqEQsw+s4dvC01QEw9PE2QX1g7KWDATQ==}
 
   '@emnapi/core@2.0.0-beta.2':
     resolution: {integrity: sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==}
@@ -51,8 +51,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@liminis/diagrams@0.2.2':
-    resolution: {integrity: sha512-Lmu8Ss6TyMxkQqZFJ2DyQd2oHJ4qiVAU6OuGtR6rUgv1ijQFD9eKknjsJrgYWIdBhHX2DWwNq4Ov1OVKEoEbTw==}
+  '@liminis/diagrams@0.2.3':
+    resolution: {integrity: sha512-Gnl4QQJdLrdhfGmqDGmUm3M4SzS2CE0z4NqbhJQDLAJdK9iDPteAjLjkblmbZrxq6j4hggNIPHmv8JTbtCBymA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -514,11 +514,11 @@ packages:
 
 snapshots:
 
-  '@dagrejs/dagre@3.1.3':
+  '@dagrejs/dagre@3.1.4':
     dependencies:
-      '@dagrejs/graphlib': 4.0.6
+      '@dagrejs/graphlib': 4.0.8
 
-  '@dagrejs/graphlib@4.0.6': {}
+  '@dagrejs/graphlib@4.0.8': {}
 
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
@@ -536,9 +536,9 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@liminis/diagrams@0.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@liminis/diagrams@0.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@dagrejs/dagre': 3.1.3
+      '@dagrejs/dagre': 3.1.4
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
