@@ -110,7 +110,7 @@
     "oxlint-tsgolint": "^7.1.2000",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tsc-alias": "^1.9.12",
+    "tsc-alias": "^1.9.13",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
